@@ -1,0 +1,36 @@
+[
+  {
+    "id": "pack_001",
+    "name": "Padrão A - Equilibrado",
+    "players": [
+      { "id": "p1", "NOME": "A. Becker", "POS": "GK", "OVERALL": "89", "VALOR DE MERCADO": "€55M", "SÁLARIO": "€150K", "IDADE": "31", "NACIONALIDADE": "Brasil", "POTENCIAL": "4", "BOLA": "Preta" },
+      { "id": "p2", "NOME": "R. Dias", "POS": "CB", "OVERALL": "88", "VALOR DE MERCADO": "€80M", "SÁLARIO": "€180K", "IDADE": "26", "NACIONALIDADE": "Portugal", "POTENCIAL": "5", "BOLA": "Preta" },
+      { "id": "p3", "NOME": "V. van Dijk", "POS": "CB", "OVERALL": "89", "VALOR DE MERCADO": "€45M", "SÁLARIO": "€220K", "IDADE": "32", "NACIONALIDADE": "Holanda", "POTENCIAL": "4", "BOLA": "Preta" },
+      { "id": "p4", "NOME": "A. Davies", "POS": "LB", "OVERALL": "85", "VALOR DE MERCADO": "€70M", "SÁLARIO": "€120K", "IDADE": "23", "NACIONALIDADE": "Canadá", "POTENCIAL": "5", "BOLA": "Ouro" },
+      { "id": "p5", "NOME": "T. Alexander-Arnold", "POS": "RB", "OVERALL": "86", "VALOR DE MERCADO": "€70M", "SÁLARIO": "€180K", "IDADE": "25", "NACIONALIDADE": "Inglaterra", "POTENCIAL": "4", "BOLA": "Ouro" },
+      { "id": "p6", "NOME": "Rodri", "POS": "DMF", "OVERALL": "90", "VALOR DE MERCADO": "€110M", "SÁLARIO": "€220K", "IDADE": "27", "NACIONALIDADE": "Espanha", "POTENCIAL": "5", "BOLA": "Preta" },
+      { "id": "p7", "NOME": "K. De Bruyne", "POS": "AMF", "OVERALL": "91", "VALOR DE MERCADO": "€70M", "SÁLARIO": "€400K", "IDADE": "32", "NACIONALIDADE": "Bélgica", "POTENCIAL": "4", "BOLA": "Preta" },
+      { "id": "p8", "NOME": "J. Bellingham", "POS": "CMF", "OVERALL": "89", "VALOR DE MERCADO": "€180M", "SÁLARIO": "€220K", "IDADE": "20", "NACIONALIDADE": "Inglaterra", "POTENCIAL": "5", "BOLA": "Preta" },
+      { "id": "p9", "NOME": "Vini Jr.", "POS": "LWF", "OVERALL": "89", "VALOR DE MERCADO": "€150M", "SÁLARIO": "€250K", "IDADE": "23", "NACIONALIDADE": "Brasil", "POTENCIAL": "5", "BOLA": "Preta" },
+      { "id": "p10", "NOME": "K. Mbappé", "POS": "CF", "OVERALL": "91", "VALOR DE MERCADO": "€180M", "SÁLARIO": "€1.5M", "IDADE": "25", "NACIONALIDADE": "França", "POTENCIAL": "5", "BOLA": "Preta" },
+      { "id": "p11", "NOME": "L. Messi", "POS": "RWF", "OVERALL": "90", "VALOR DE MERCADO": "€35M", "SÁLARIO": "€500K", "IDADE": "36", "NACIONALIDADE": "Argentina", "POTENCIAL": "4", "BOLA": "Preta" }
+    ]
+  },
+  {
+    "id": "pack_002",
+    "name": "Padrão B - Jovem Promessa",
+    "players": [
+      { "id": "p12", "NOME": "G. Donnarumma", "POS": "GK", "OVERALL": "87", "VALOR DE MERCADO": "€45M", "SÁLARIO": "€180K", "IDADE": "25", "NACIONALIDADE": "Itália", "POTENCIAL": "5", "BOLA": "Ouro" },
+      { "id": "p13", "NOME": "W. Saliba", "POS": "CB", "OVERALL": "86", "VALOR DE MERCADO": "€80M", "SÁLARIO": "€100K", "IDADE": "23", "NACIONALIDADE": "França", "POTENCIAL": "5", "BOLA": "Ouro" },
+      { "id": "p14", "NOME": "J. Gvardiol", "POS": "CB", "OVERALL": "82", "VALOR DE MERCADO": "€75M", "SÁLARIO": "€110K", "IDADE": "22", "NACIONALIDADE": "Croácia", "POTENCIAL": "5", "BOLA": "Ouro" },
+      { "id": "p15", "NOME": "A. Baldé", "POS": "LB", "OVERALL": "81", "VALOR DE MERCADO": "€50M", "SÁLARIO": "€60K", "IDADE": "20", "NACIONALIDADE": "Espanha", "POTENCIAL": "5", "BOLA": "Prata" },
+      { "id": "p16", "NOME": "R. James", "POS": "RB", "OVERALL": "84", "VALOR DE MERCADO": "€55M", "SÁLARIO": "€150K", "IDADE": "24", "NACIONALIDADE": "Inglaterra", "POTENCIAL": "4", "BOLA": "Ouro" },
+      { "id": "p17", "NOME": "D. Rice", "POS": "DMF", "OVERALL": "87", "VALOR DE MERCADO": "€110M", "SÁLARIO": "€200K", "IDADE": "25", "NACIONALIDADE": "Inglaterra", "POTENCIAL": "4", "BOLA": "Ouro" },
+      { "id": "p18", "NOME": "J. Musiala", "POS": "AMF", "OVERALL": "86", "VALOR DE MERCADO": "€110M", "SÁLARIO": "€100K", "IDADE": "21", "NACIONALIDADE": "Alemanha", "POTENCIAL": "5", "BOLA": "Ouro" },
+      { "id": "p19", "NOME": "Pedri", "POS": "CMF", "OVERALL": "86", "VALOR DE MERCADO": "€90M", "SÁLARIO": "€150K", "IDADE": "21", "NACIONALIDADE": "Espanha", "POTENCIAL": "5", "BOLA": "Ouro" },
+      { "id": "p20", "NOME": "B. Saka", "POS": "RWF", "OVERALL": "87", "VALOR DE MERCADO": "€120M", "SÁLARIO": "€195K", "IDADE": "22", "NACIONALIDADE": "Inglaterra", "POTENCIAL": "5", "BOLA": "Ouro" },
+      { "id": "p21", "NOME": "E. Haaland", "POS": "CF", "OVERALL": "91", "VALOR DE MERCADO": "€180M", "SÁLARIO": "€375K", "IDADE": "23", "NACIONALIDADE": "Noruega", "POTENCIAL": "5", "BOLA": "Preta" },
+      { "id": "p22", "NOME": "P. Foden", "POS": "LWF", "OVERALL": "87", "VALOR DE MERCADO": "€110M", "SÁLARIO": "€225K", "IDADE": "23", "NACIONALIDADE": "Inglaterra", "POTENCIAL": "5", "BOLA": "Ouro" }
+    ]
+  }
+]

@@ -1,0 +1,38 @@
+rules_version = '2';
+
+// Função para verificar se o usuário autenticado tem o custom claim de administrador.
+function isAppAdmin() {
+  return request.auth.token.admin == true;
+}
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    
+    // Usuários podem ler, criar e atualizar seus próprios dados.
+    // Administradores podem ler e escrever em qualquer documento de usuário.
+    match /users/{userId} {
+      allow read, write: if request.auth.uid == userId || isAppAdmin();
+      allow delete: if isAppAdmin();
+    }
+    
+    // Qualquer usuário autenticado pode listar a coleção de usuários.
+    match /users/{document=**} {
+      allow list: if request.auth != null;
+    }
+    
+    // Qualquer usuário autenticado pode ler os dados da liga (campeonatos, etc.).
+    // Apenas administradores podem escrever (criar, editar, deletar) nesses documentos.
+    match /leagueData/{docId} {
+      allow read: if request.auth != null;
+      allow write: if isAppAdmin();
+    }
+
+    // Regra para a coleção de confirmação de claims.
+    match /user_claims/{userId} {
+      // Apenas a Cloud Function (através do SDK Admin) deve escrever aqui.
+      // E apenas o administrador do app pode ler.
+      allow read: if isAppAdmin();
+      allow write: if false; // Ninguém pode escrever diretamente, só o backend.
+    }
+  }
+}
